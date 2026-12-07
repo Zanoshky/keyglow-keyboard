@@ -3,6 +3,6 @@ contact_links:
   - name: User guide
     url: https://zanoshky.github.io/keyglow-keyboard/
     about: Setup, languages, looks, typing help and answers to common questions.
-  - name: keyglow.zanoski.com
-    url: https://keyglow.zanoski.com
-    about: The Keyglow website, with the privacy policy and contact details.
+  - name: Privacy policy
+    url: https://zanoshky.github.io/keyglow-keyboard/privacy.html
+    about: How Keyglow handles your data, and the contact details.
