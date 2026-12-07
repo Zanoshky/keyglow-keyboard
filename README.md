@@ -17,15 +17,15 @@
   <img src="docs/img/phone-1-rainbow.webp" width="320" alt="Keyglow with every key lit in its own colour">
 </p>
 
-This repo is the public home for Keyglow users: the user guide, bug reports and feature requests. The app itself is a paid Android keyboard and its source is not here.
+This repo is the public home for Keyglow users. It has the user guide, bug reports and feature requests. The app is a paid Android keyboard. Its source is not here.
 
 ## Quick start
 
 1. Install Keyglow from Google Play. It runs on Android 10 to 17.
-2. Open it and tap Turn on Keyglow. Switch it on in Android's list of keyboards.
+2. Open it and tap Turn on Keyglow. Switch it on in the list of keyboards of Android.
 3. Tap Switch to Keyglow and pick it.
-4. Type in the try it field. With Hyprtile or Phosphor as your home screen, the keys already wear your theme.
-5. Turn on the languages you write in, then pick the lighting you like.
+4. Type in the try it field. If you use Hyprtile or Phosphor as your home screen, the keys already wear your theme.
+5. Turn on the languages that you write in. Then pick the lighting that you like.
 
 ## The guide
 
@@ -40,10 +40,10 @@ The guide source is plain HTML in [docs](docs).
 
 ## Report a bug or ask for a feature
 
-1. Search the [open issues](https://github.com/Zanoshky/keyglow-keyboard/issues) first. If yours is there, add a thumbs up or a comment.
+1. Search the [open issues](https://github.com/Zanoshky/keyglow-keyboard/issues) first. If your issue is there, add a thumbs up or a comment.
 2. Otherwise open a [bug report](https://github.com/Zanoshky/keyglow-keyboard/issues/new?template=bug_report.yml) or a [feature request](https://github.com/Zanoshky/keyglow-keyboard/issues/new?template=feature_request.yml).
-3. Add your app version, phone model and Android version, and a screenshot if you can. A keyboard screenshot often shows what you typed, so crop out anything private first: issues are public.
+3. Add your app version, phone model and Android version. Add a screenshot if you can. A keyboard screenshot often shows what you typed. Crop out anything private first, because issues are public.
 
 ## License
 
-The guide text and images in this repo are shared under [CC BY 4.0](LICENSE). The Keyglow app itself is proprietary and is not covered by this license. The JetBrains Mono font in [docs/fonts](docs/fonts) is under the [SIL Open Font License 1.1](docs/fonts/OFL.txt).
+We share the guide text and images in this repo under [CC BY 4.0](LICENSE). The Keyglow app is proprietary. This license does not cover it. The JetBrains Mono font in [docs/fonts](docs/fonts) has the [SIL Open Font License 1.1](docs/fonts/OFL.txt).
