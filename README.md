@@ -17,7 +17,7 @@
   <img src="docs/img/phone-1-rainbow.webp" width="320" alt="Keyglow with every key lit in its own colour">
 </p>
 
-This repo is the public home for Keyglow users. It has the user guide, bug reports and feature requests. Keyglow is a paid Android keyboard. Its source code is not in this repo.
+This repo is the public home for Keyglow users. It has the user guide, bug reports and feature requests. Keyglow is a free Android keyboard with an optional Pro. Its source code is not in this repo.
 
 ## Quick start
 
